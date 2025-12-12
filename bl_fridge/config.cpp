@@ -1,12 +1,3 @@
-////////////////////////////////////////////////////////////////////
-//DeRap: config.bin
-//Produced from mikero's Dos Tools Dll version 10.13
-//https://mikero.bytex.digital/Downloads
-//'now' is Fri Dec 12 13:54:30 2025 : 'file' last modified on Tue Feb 14 19:26:20 2023
-////////////////////////////////////////////////////////////////////
-
-#define _ARMA_
-
 class CfgPatches
 {
 	class bl_fridge

@@ -94,12 +94,20 @@ class bl_old_fridge : bl_thing
 	}
 
 	override void Open()
-	{
+	{	
 		m_Openable.Open();
 		GetInventory().UnlockInventory(HIDE_INV_FROM_SCRIPT);
 		SoundSynchRemote();
+		SetSynchDirty();
 		UpdateVisualState();
 		bl_AutomaticClose( true );
+		//m_Openable.Open();
+		//GetInventory().UnlockInventory(HIDE_INV_FROM_SCRIPT);
+		//SoundSynchRemote();
+		//UpdateVisualState();
+		//bl_AutomaticClose( true );
+		//Test super.Open();
+        //Test SetSynchDirty();
 	}
 
 	override void Close()
@@ -107,8 +115,16 @@ class bl_old_fridge : bl_thing
 		m_Openable.Close();
 		GetInventory().LockInventory(HIDE_INV_FROM_SCRIPT);
 		SoundSynchRemote();
+		SetSynchDirty();
 		UpdateVisualState();
 		bl_AutomaticClose( false );
+		//m_Openable.Close();
+		//GetInventory().LockInventory(HIDE_INV_FROM_SCRIPT);
+		//SoundSynchRemote();
+		//UpdateVisualState();
+		//bl_AutomaticClose( false );
+		//Test super.Close();
+        //Test SetSynchDirty();
 	}
 
 	override bool IsOpen()
@@ -176,7 +192,7 @@ class bl_old_fridge : bl_thing
 		if ( !IsBeingPlaced() )
 		{			
 			//sound sync
-			if ( IsSoundSynchRemote() && m_Initialized )
+			if ( !IsBeingPlaced() && m_Initialized )
 			{
 				if ( IsOpen() )
 				{
