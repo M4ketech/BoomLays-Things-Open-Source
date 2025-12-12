@@ -1,0 +1,110 @@
+ImageSetClass {
+ Name "bl_pallet_box"
+ RefSize 2048 2048
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{F64E09529249606A}bl_pallet_box/gui/imageset/icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass palletframe {
+   Name "palletframe"
+   Pos -1 1528
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass tools {
+   Name "tools"
+   Pos 0 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass ammo {
+   Name "ammo"
+   Pos 256 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass build {
+   Name "build"
+   Pos 510 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass car {
+   Name "car"
+   Pos 768 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass cloth {
+   Name "cloth"
+   Pos 1025 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass food {
+   Name "food"
+   Pos 1281 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass medical {
+   Name "medical"
+   Pos 1536 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass sidearm {
+   Name "sidearm"
+   Pos 1792 1792
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass plant {
+   Name "plant"
+   Pos 1792 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass repair {
+   Name "repair"
+   Pos 1536 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass rifle {
+   Name "rifle"
+   Pos 1281 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass scope {
+   Name "scope"
+   Pos 1023 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass trader {
+   Name "trader"
+   Pos 767 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass explosion {
+   Name "explosion"
+   Pos 511 1536
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass incoming {
+   Name "incoming"
+   Pos 255 1536
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

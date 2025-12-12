@@ -1,0 +1,180 @@
+class bl_greenhouse : bl_thing
+{
+	
+	protected ref OpenableBehaviour m_Openable;
+
+	void bl_greenhouse()
+	{
+
+		m_Openable = new OpenableBehaviour(false);
+				
+		RegisterNetSyncVariableBool("m_Openable.m_IsOpened");
+		RegisterNetSyncVariableBool("m_IsSoundSynchRemote");
+		RegisterNetSyncVariableBool("m_IsPlaceSound");
+
+	}
+
+	override string Get_KitByName()
+	{
+		return "bl_special_item_Kit";
+	}
+
+	override string Get_PrefabKitByName()
+	{
+		return "bl_greenhouse_Kit";
+	}
+
+	override string Get_RessourceType()
+	{
+		return "bl_pallet";
+	}
+
+	override int Get_RessourceAmount()
+	{
+		return 5;
+	}
+
+	override int GetDamageSystemVersionChange()
+	{
+		return 110;
+	}
+
+	override void EEInit()
+	{
+		super.EEInit();
+
+		GetInventory().UnlockInventory(HIDE_INV_FROM_SCRIPT);
+		
+		UpdateVisualState();
+		
+	}
+
+	override void OnStoreSave( ParamsWriteContext ctx )
+	{   
+		super.OnStoreSave( ctx );
+		
+		ctx.Write( m_Openable.IsOpened() );
+		
+	}
+
+	override bool OnStoreLoad( ParamsReadContext ctx, int version )
+	{
+		if ( !super.OnStoreLoad( ctx, version ) )
+			return false;
+		
+		bool opened;
+		if ( version >= 110 && !ctx.Read( opened ) )
+		{
+			return false;
+		}
+		
+		if ( opened )
+		{
+			Open();
+		}
+		else
+		{
+			Close();
+		}
+		
+		return true;
+	}
+
+	override void Open()
+	{
+		m_Openable.Open();
+		SoundSynchRemote();
+		UpdateVisualState();
+	}
+
+	override void Close()
+	{
+		m_Openable.Close();
+		SoundSynchRemote();
+		UpdateVisualState();
+	}
+
+	override bool IsOpen()
+	{
+		return m_Openable.IsOpened();
+	}
+
+	override protected void UpdateVisualState()
+	{
+		if ( IsOpen() )
+		{
+			SetAnimationPhase("doors1",0);
+		}
+		else
+		{
+			SetAnimationPhase("doors1",1);
+		}
+	}
+	
+	override bool CanPutInCargo( EntityAI parent )
+    {
+        return false;
+    }
+    
+    override bool CanPutIntoHands(EntityAI parent)
+    {
+        return false;
+    }
+
+  	override void SoundChangeOpenPlay()
+	{
+		EffectSound sound =	SEffectManager.PlaySound( "BLGreenhouseOpen_SoundSet", GetPosition() );
+		sound.SetAutodestroy( true );
+	}
+
+	override void SoundChangeClosePlay()
+	{
+		EffectSound sound =	SEffectManager.PlaySound( "BLGreenhouseClose_SoundSet", GetPosition() );
+		sound.SetAutodestroy( true );
+	}
+
+	override void OnVariablesSynchronized()
+	{
+		super.OnVariablesSynchronized();
+		
+		if ( !IsBeingPlaced() )
+		{			
+			//sound sync
+			if ( IsSoundSynchRemote() && m_Initialized )
+			{
+				if ( IsOpen() )
+				{
+					SoundChangeOpenPlay();
+				}
+				
+				if ( !IsOpen() )
+				{
+					SoundChangeClosePlay();
+				}
+			}
+		}
+		UpdateVisualState();
+	}
+
+	override bool IsCargoEmpty()
+    {
+    	if (GetNumberOfItems() < 1 &&  GetInventory().AttachmentCount() < 1)
+		{
+			return true;
+		}
+        return false;
+    }
+
+    override bool bl_IsOpenable()
+    {
+    	return true;
+    }
+
+    override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionCloseGreenhouse_bl);
+		AddAction(ActionOpenGreenhouse_bl);
+	}
+
+};

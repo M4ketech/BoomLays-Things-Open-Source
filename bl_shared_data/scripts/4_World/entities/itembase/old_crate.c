@@ -1,0 +1,1 @@
+class bl_old_crate: bl_placeable {};

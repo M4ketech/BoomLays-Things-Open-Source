@@ -1,0 +1,1 @@
+#define bl_rain_collector

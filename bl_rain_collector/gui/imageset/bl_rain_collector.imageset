@@ -1,0 +1,20 @@
+ImageSetClass {
+ Name "bl_rain_collector"
+ RefSize 256 256
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{E7EB70AC04617DAB}bl_rain_collector/gui/imageset/canister.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass canister {
+   Name "canister"
+   Pos 0 0
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

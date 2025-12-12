@@ -1,0 +1,1 @@
+class bl_repair_anvil : Inventory_Base {};

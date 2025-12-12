@@ -1,0 +1,1 @@
+#define bl_pallet_furniture

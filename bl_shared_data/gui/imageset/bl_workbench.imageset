@@ -1,0 +1,110 @@
+ImageSetClass {
+ Name "bl_workbench"
+ RefSize 1024 1024
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{96839268D1F81918}bl_shared_data/gui/imageset/workbench_icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass hammer {
+   Name "hammer"
+   Pos 0 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass handsaw {
+   Name "handsaw"
+   Pos 256 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass hatchet {
+   Name "hatchet"
+   Pos 512 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass pickaxe {
+   Name "pickaxe"
+   Pos 768 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass sledgehammer {
+   Name "sledgehammer"
+   Pos 0 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass screwdriver {
+   Name "screwdriver"
+   Pos 256 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass shovel {
+   Name "shovel"
+   Pos 512 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass pliers {
+   Name "pliers"
+   Pos 768 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass pipewrench {
+   Name "pipewrench"
+   Pos 0 512
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass axe {
+   Name "axe"
+   Pos 256 512
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass wrench {
+   Name "wrench"
+   Pos 512 512
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass electronicrepair {
+   Name "electronicrepair"
+   Pos 768 513
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass epoxy {
+   Name "epoxy"
+   Pos 513 768
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass repairkit {
+   Name "repairkit"
+   Pos 767 769
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass any {
+   Name "any"
+   Pos 256 768
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass pipe {
+   Name "pipe"
+   Pos 0 768
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

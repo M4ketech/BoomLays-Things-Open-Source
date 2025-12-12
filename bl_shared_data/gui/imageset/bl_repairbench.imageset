@@ -1,0 +1,62 @@
+ImageSetClass {
+ Name "bl_repairbench"
+ RefSize 1024 1024
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{0CF36D5E2DD447C0}bl_shared_data/gui/imageset/repairbench_icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass tire {
+   Name "tire"
+   Pos 0 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass whetstone {
+   Name "whetstone"
+   Pos 256 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass electronic {
+   Name "electronic"
+   Pos 511 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass epoxy {
+   Name "epoxy"
+   Pos 768 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass weapon {
+   Name "weapon"
+   Pos 768 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass leather {
+   Name "leather"
+   Pos 512 256
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass sewing {
+   Name "sewing"
+   Pos 261 257
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass anvil {
+   Name "anvil"
+   Pos 1 261
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

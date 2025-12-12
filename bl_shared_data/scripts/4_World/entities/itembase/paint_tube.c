@@ -1,0 +1,1 @@
+class bl_paint_tube : ItemBase {};

@@ -1,0 +1,98 @@
+ImageSetClass {
+ Name "bl_shared_data"
+ RefSize 2048 1024
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{29C47DC5F6F26CB3}bl_shared_data/gui/imageset/icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass pillow {
+   Name "pillow"
+   Pos 0 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass compass {
+   Name "compass"
+   Pos 256 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass pen {
+   Name "pen"
+   Pos 512 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass map {
+   Name "map"
+   Pos 768 0
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass oldcrate {
+   Name "oldcrate"
+   Pos 765 269
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass waterproofbag {
+   Name "waterproofbag"
+   Pos 251 284
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass firstaidkit {
+   Name "firstaidkit"
+   Pos 503 284
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass protcase {
+   Name "protcase"
+   Pos 9 554
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass ammobox {
+   Name "ammobox"
+   Pos 4 283
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass shelf {
+   Name "shelf"
+   Pos 295 563
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass painttube {
+   Name "painttube"
+   Pos 1036 2
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass coffee_mug {
+   Name "coffee_mug"
+   Pos 1536 767
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass coffee_beans {
+   Name "coffee_beans"
+   Pos 1791 768
+   Size 256 256
+   Flags 0
+  }
+  ImageSetDefClass snacks {
+   Name "snacks"
+   Pos 1792 512
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

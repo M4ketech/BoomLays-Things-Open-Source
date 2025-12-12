@@ -1,0 +1,20 @@
+ImageSetClass {
+ Name "bl_pallet"
+ RefSize 256 256
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{A97BF1149A1644BD}pallet/gui/imageset/icons.edds"
+  }
+ }
+ Images {
+  ImageSetDefClass pallet {
+   Name "pallet"
+   Pos 0 0
+   Size 256 256
+   Flags 0
+  }
+ }
+ Groups {
+ }
+}

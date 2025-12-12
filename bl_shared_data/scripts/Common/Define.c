@@ -1,0 +1,1 @@
+#define bl_shared_data

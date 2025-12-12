@@ -1,0 +1,31 @@
+modded class ActionConstructor
+{
+	override void RegisterActions(TTypenameArray actions)
+	{
+		super.RegisterActions(actions);
+		//actions.Insert(ActionOpenSpecial_bl);
+		//actions.Insert(ActionCloseSpecial_bl);
+		actions.Insert(ActionOpenGreenhouse_bl);
+		actions.Insert(ActionCloseGreenhouse_bl);
+		//actions.Insert(ActionDismantleSpecialItem_bl);
+		actions.Insert(ActionThrowAway_bl);
+		actions.Insert(ActionCreateGreenhouseGardenPlot_bl);
+		actions.Insert(ActionCraftFridge_bl);
+		actions.Insert(ActionCraftRepairbench_bl);
+		//actions.Insert(ActionInfoBoard_bl);
+		actions.Insert(ActionRepairbench_bl);
+		actions.Insert(ActionCraftDeskLamp_bl);
+		actions.Insert(ActionCraftFloorLamp_bl);
+		actions.Insert(ActionCraftSmallSpot_bl);
+		actions.Insert(Action_BL_Solarpanel_OnOff);
+		actions.Insert(Action_BL_TakeFromLogStorage);
+		actions.Insert(ActionCraftSolarPanel_bl);
+		actions.Insert(ActionCraftFirewoodStorage_bl);
+		actions.Insert(Action_BL_MakeCoffee);
+		actions.Insert(Action_BL_BuyCoffee);
+		actions.Insert(ActionCraftCoffeeMachine_bl);
+		actions.Insert(Action_BL_BuySnack);
+		actions.Insert(Action_BL_HitMachine);
+		//actions.Insert(Action_BL_CableReel_OnOff);
+	};
+};
