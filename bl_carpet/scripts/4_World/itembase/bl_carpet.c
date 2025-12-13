@@ -53,8 +53,6 @@ class bl_carpet: bl_thing
 
 }
 
-
-
 class bl_anatolian_carpet_1: bl_carpet 
 {
 

@@ -11,21 +11,17 @@ class ActionFoldCarpet_bl_CB : ActionContinuousBaseCB
 		return UATimeSpent.DEFAULT;
 	}
 };
-
 class ActionFoldCarpet_bl: ActionContinuousBase
 {
-
 	void ActionFoldCarpet_bl()
 	{
 		m_CallbackClass = ActionFoldCarpet_bl_CB;
 		m_CommandUID = DayZPlayerConstants.CMD_ACTIONFB_CRAFTING;
 		m_FullBody = true;
 		m_StanceMask = DayZPlayerConstants.STANCEMASK_CROUCH;	
-		
 		m_SpecialtyWeight = UASoftSkillsWeight.ROUGH_HIGH;
 		m_Text = "#STR_ActionFold";
 	}
-
 	override void CreateConditionComponents()  
 	{	
 		m_ConditionItem = new CCINone;
@@ -35,12 +31,10 @@ class ActionFoldCarpet_bl: ActionContinuousBase
 	override string GetText()
 	{
 		PlayerBase player = PlayerBase.Cast( GetGame().GetPlayer() );
-
 		if ( player )
 		{
 			return "#STR_ActionFold";
 		}
-		
 		return "";
 	}
 
@@ -66,16 +60,12 @@ class ActionFoldCarpet_bl: ActionContinuousBase
 
 	override bool ActionCondition( PlayerBase player, ActionTarget target, ItemBase item )
 	{	
-		
 		if (player.GetBrokenLegs() == eBrokenLegs.BROKEN_LEGS)
 			return false;
-
 		bl_carpet ActionItem = bl_carpet.Cast( target.GetObject() );
-
 		if ( ActionItem )
 		{
 			EntityAI item_in_hands = EntityAI.Cast( player.GetHumanInventory().GetEntityInHands() );
-
 			if ( item_in_hands == NULL )
 			{
 				if ( ActionItem.MemoryPointExists( "check" ) )
@@ -91,10 +81,8 @@ class ActionFoldCarpet_bl: ActionContinuousBase
 				}
 			}
 		}
-
 		return false;
 	}
-
 	override void OnFinishProgressServer( ActionData action_data ) 
 	{
 		bl_carpet ActionItem = bl_carpet.Cast( action_data.m_Target.GetObject() );
@@ -103,17 +91,13 @@ class ActionFoldCarpet_bl: ActionContinuousBase
 		{
 			string kit = ActionItem.Get_PrefabKitByName();
 			vector ItemPos = ActionItem.GetPosition();
-
 			EntityAI ntarget = EntityAI.Cast( GetGame().CreateObject( kit, ItemPos) );
-
 			ActionItem.Delete();
 
 			if (action_data.m_Player)
 			{
 				action_data.m_Player.PredictiveTakeEntityToHands( ntarget );
 			}
-
 		}
-
 	}
 };

@@ -25,8 +25,6 @@ class bl_anatolian_carpet_1_Kit: bl_carpet_Kit
 
 };
 
-
-
 class bl_anatolian_carpet_2_Kit: bl_carpet_Kit
 {
 

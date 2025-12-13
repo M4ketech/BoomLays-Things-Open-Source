@@ -1,12 +1,3 @@
-////////////////////////////////////////////////////////////////////
-//DeRap: anatolian_carpet\config.bin
-//Produced from mikero's Dos Tools Dll version 10.13
-//https://mikero.bytex.digital/Downloads
-//'now' is Fri Dec 12 13:54:40 2025 : 'file' last modified on Sun Feb 12 12:35:08 2023
-////////////////////////////////////////////////////////////////////
-
-#define _ARMA_
-
 class CfgPatches
 {
 	class bl_anatolian_carpet
