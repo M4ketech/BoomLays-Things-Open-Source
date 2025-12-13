@@ -1,13 +1,11 @@
 modded class PlayerBase
 {	
-
 	protected int m_PersonalContainerID;
 	protected bool m_HasActiveContainer;
 
 	override void Init()
 	{
 		super.Init();
-		
 		RegisterNetSyncVariableInt("m_PersonalContainerID", int.MIN, int.MAX);
 		RegisterNetSyncVariableBool("m_HasActiveContainer");	
 

@@ -1,6 +1,5 @@
 class bl_deposit_container: Container_Base
 {
-
 	private int m_ContainerID;
 	private int m_OwnerID;
 	private bool m_Open = false;
@@ -14,9 +13,7 @@ class bl_deposit_container: Container_Base
 	override void EEInit()
 	{
 		super.EEInit();
-
 		GetInventory().LockInventory(HIDE_INV_FROM_SCRIPT);
-
 		RegisterContainer();	
 	}
 
@@ -94,8 +91,6 @@ class bl_deposit_container: Container_Base
 		}
 
 		return !IsOnItemBlacklist( item );
-
-		
 	}
 
 	bool IsOnItemBlacklist( EntityAI item )
@@ -159,7 +154,6 @@ class bl_deposit_container: Container_Base
 		}
 
 		return false;
-
 	}
 
 	void ContainerToPlayer( PlayerBase player, vector position )
@@ -209,11 +203,8 @@ class bl_deposit_container: Container_Base
 			{
 				return true;
 			}
-
 		}
-
 		return false;
-
 	}
 
 	override bool CanReceiveAttachment( EntityAI attachment, int slotId ) 
@@ -230,9 +221,7 @@ class bl_deposit_container: Container_Base
 				return !IsOnItemBlacklist( attachment );
 			}
 		}
-
 		return false;
-
 	}
 
 	override bool CanPutInCargo( EntityAI parent )
@@ -244,5 +233,4 @@ class bl_deposit_container: Container_Base
 	{
 		return false;
 	}
-
 }

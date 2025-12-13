@@ -1,12 +1,3 @@
-////////////////////////////////////////////////////////////////////
-//DeRap: config.bin
-//Produced from mikero's Dos Tools Dll version 10.13
-//https://mikero.bytex.digital/Downloads
-//'now' is Fri Dec 12 13:54:36 2025 : 'file' last modified on Sat Feb 25 20:50:11 2023
-////////////////////////////////////////////////////////////////////
-
-#define _ARMA_
-
 class CfgPatches
 {
 	class bl_deposit

@@ -17,17 +17,14 @@ class bl_deposit_point: ItemBase
 		{
 			Area = DepotTrigger.Cast(GetGame().CreateObject("DepotTrigger", GetContainerSpawn() ));
 		}
-		
 	}
-
-//	void ~bl_deposit_point()
-//	{
-//		if( Area )
-//		{
-//			GetGame().ObjectDelete( Area );
-//		}
-//	}
-
+	//	void ~bl_deposit_point()
+	//	{
+	//		if( Area )
+	//		{
+	//			GetGame().ObjectDelete( Area );
+	//		}
+	//	}
 	vector GetContainerSpawn()
 	{
 		return this.GetPosition() + bl_ContainerSpawn;
@@ -37,34 +34,28 @@ class bl_deposit_point: ItemBase
 	{
 		return false;
 	}
-	
 	override bool CanPutIntoHands( EntityAI parent )
 	{
 		return false;
 	}
-
 	void SoundGetContainer()
     {
 
     }
-
     void SoundHideContainer()
     {
 
     }
-
 	override void SetActions()
 	{
 		super.SetActions();
 		
 		AddAction(ActionDepot_BL);
 	}
-
 };
 
 class bl_large_depot: bl_deposit_point
 {
-
 	override void SoundGetContainer()
     {
     	#ifndef SERVER
@@ -72,7 +63,6 @@ class bl_large_depot: bl_deposit_point
     	m_SoundGetContainer.SetSoundAutodestroy( true );
     	#endif
     }
-
     override void SoundHideContainer()
     {
     	#ifndef SERVER
@@ -80,12 +70,10 @@ class bl_large_depot: bl_deposit_point
     	m_SoundHideContainer.SetSoundAutodestroy( true );
     	#endif
     }
-
 };
 
 class bl_small_depot: bl_deposit_point
 {
-
 	override void SoundGetContainer()
     {
     	#ifndef SERVER
@@ -93,7 +81,6 @@ class bl_small_depot: bl_deposit_point
     	m_SoundGetContainer.SetSoundAutodestroy( true );
     	#endif
     }
-
     override void SoundHideContainer()
     {
     	#ifndef SERVER
@@ -101,5 +88,4 @@ class bl_small_depot: bl_deposit_point
     	m_SoundHideContainer.SetSoundAutodestroy( true );
     	#endif
     }
-
 };

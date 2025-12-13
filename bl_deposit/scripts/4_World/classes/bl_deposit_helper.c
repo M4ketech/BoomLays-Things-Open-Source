@@ -1,18 +1,14 @@
 class bl_deposit_helper
 {
-
 	static ref array<bl_deposit_container> m_DepositContainer = new array<bl_deposit_container>;
 
 	static bool AddDepositContainer( bl_deposit_container container )
 	{
-
 		if( !FindContainerByID( container.GetContainerID() ) )
 		{
 			m_DepositContainer.Insert( container );
 		}
-
 		return FindContainerByID( container.GetContainerID() );
-
 	}
 
 	static bool DelDepositContainer( bl_deposit_container to_del )
@@ -21,7 +17,6 @@ class bl_deposit_helper
 		{
 			return false;
 		}
-
 		// ... or it would cause NULL Pointer on server shutdown
 		if ( !m_DepositContainer )
 		{
@@ -64,11 +59,8 @@ class bl_deposit_helper
 		{
 			
 			NewContainer.SetContainerID( PersonalID );
-
 			AddDepositContainer( NewContainer );
-
 			return NewContainer;
-
 		}
 
 		return NULL;
@@ -93,7 +85,6 @@ class bl_deposit_helper
 				}
 			}
 		}
-
 		return CreateDepositContainer( player );
 	}
 
@@ -109,13 +100,10 @@ class bl_deposit_helper
 				}
 			}
 		}
-
 		return false;
 	}
 
 };
-
-
 
 ref bl_deposit_helper m_DepositHelper;
 static bl_deposit_helper GetBLDepositHelper()

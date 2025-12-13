@@ -46,9 +46,7 @@ class ActionDepot_BL: ActionInteractBase
 				return true;
 			}
 		}
-
 		return false;
-
 	}
 
 	override void OnExecuteServer( ActionData action_data )
@@ -76,8 +74,7 @@ class ActionDepot_BL: ActionInteractBase
 			{
 				PlayersContainer.ContainerToSafePlace( player );
 			}
-		}
-		
+		}	
 	}
 
 	override void OnExecuteClient( ActionData action_data )
@@ -94,15 +91,12 @@ class ActionDepot_BL: ActionInteractBase
 			{
 				action_target.SoundHideContainer();
 			}
-	
 		}
 	}
 	
 	override void OnEndServer( ActionData action_data )
 	{
-
 		bl_deposit_point action_target = bl_deposit_point.Cast( action_data.m_Target.GetObject() );
-
 		if( action_target )
 		{
 			action_target.SoundSynchRemoteReset();

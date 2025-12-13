@@ -1,6 +1,5 @@
 class DepotTrigger: Trigger
 {
-
 	override void EOnInit(IEntity other, int extra)
 	{
 		SetExtents("-5 -1 -5", "5 1 5");
@@ -21,10 +20,6 @@ class DepotTrigger: Trigger
 				player.StoreActiveContainer();
 			}
 		}
-
 		super.EOnLeave(other, extra);
-
 	}
-
-
 }
